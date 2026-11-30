@@ -2615,7 +2615,7 @@
             },
             "to": [
                 {
-                    "key_code": "equal_sign",
+                    "key_code": "r",
                     "modifiers": [
                         "control",
                         "option",
@@ -3000,7 +3000,7 @@
             },
             "to": [
                 {
-                    "key_code": "left_control",
+                    "key_code": "semicolon",
                     "modifiers": [
                         "control",
                         "option",
@@ -3825,7 +3825,7 @@
             },
             "to": [
                 {
-                    "key_code": "quote",
+                    "key_code": "slash",
                     "modifiers": [
                         "control",
                         "option",
@@ -3990,7 +3990,7 @@
             },
             "to": [
                 {
-                    "key_code": "semicolon",
+                    "key_code": "quote",
                     "modifiers": [
                         "control",
                         "option",
@@ -4045,7 +4045,7 @@
             },
             "to": [
                 {
-                    "key_code": "slash",
+                    "key_code": "equal_sign",
                     "modifiers": [
                         "control",
                         "option",
@@ -4321,116 +4321,6 @@
             "to": [
                 {
                     "key_code": "v",
-                    "modifiers": [
-                        "control",
-                        "option",
-                        "shift",
-                        "command"
-                    ]
-                },
-                {
-                    "set_variable": {
-                        "name": "hyper_oneshot",
-                        "value": 0
-                    }
-                },
-                {
-                    "set_variable": {
-                        "name": "right_shift_tapped",
-                        "value": 0
-                    }
-                },
-                {
-                    "set_notification_message": {
-                        "id": "hyper_mode",
-                        "text": ""
-                    }
-                }
-            ],
-            "type": "basic"
-        },
-        {
-            "conditions": [
-                {
-                    "identifiers": [
-                        {
-                            "is_built_in_keyboard": true
-                        }
-                    ],
-                    "type": "device_if"
-                },
-                {
-                    "name": "hyper_oneshot",
-                    "type": "variable_if",
-                    "value": 1
-                }
-            ],
-            "from": {
-                "key_code": "right_command",
-                "modifiers": {
-                    "optional": [
-                        "any"
-                    ]
-                }
-            },
-            "to": [
-                {
-                    "key_code": "r",
-                    "modifiers": [
-                        "control",
-                        "option",
-                        "shift",
-                        "command"
-                    ]
-                },
-                {
-                    "set_variable": {
-                        "name": "hyper_oneshot",
-                        "value": 0
-                    }
-                },
-                {
-                    "set_variable": {
-                        "name": "right_shift_tapped",
-                        "value": 0
-                    }
-                },
-                {
-                    "set_notification_message": {
-                        "id": "hyper_mode",
-                        "text": ""
-                    }
-                }
-            ],
-            "type": "basic"
-        },
-        {
-            "conditions": [
-                {
-                    "identifiers": [
-                        {
-                            "is_built_in_keyboard": true
-                        }
-                    ],
-                    "type": "device_if"
-                },
-                {
-                    "name": "hyper_oneshot",
-                    "type": "variable_if",
-                    "value": 1
-                }
-            ],
-            "from": {
-                "key_code": "right_option",
-                "modifiers": {
-                    "optional": [
-                        "any"
-                    ]
-                }
-            },
-            "to": [
-                {
-                    "key_code": "right_command",
                     "modifiers": [
                         "control",
                         "option",
@@ -5403,7 +5293,7 @@
             },
             "to": [
                 {
-                    "key_code": "equal_sign"
+                    "key_code": "r"
                 }
             ],
             "type": "basic"
@@ -5585,7 +5475,7 @@
             },
             "to": [
                 {
-                    "key_code": "left_control"
+                    "key_code": "semicolon"
                 }
             ],
             "type": "basic"
@@ -5975,7 +5865,7 @@
             },
             "to": [
                 {
-                    "key_code": "quote"
+                    "key_code": "slash"
                 }
             ],
             "type": "basic"
@@ -6053,7 +5943,7 @@
             },
             "to": [
                 {
-                    "key_code": "semicolon"
+                    "key_code": "quote"
                 }
             ],
             "type": "basic"
@@ -6079,7 +5969,7 @@
             },
             "to": [
                 {
-                    "key_code": "slash"
+                    "key_code": "equal_sign"
                 }
             ],
             "type": "basic"
@@ -6210,58 +6100,6 @@
             "to": [
                 {
                     "key_code": "v"
-                }
-            ],
-            "type": "basic"
-        },
-        {
-            "conditions": [
-                {
-                    "identifiers": [
-                        {
-                            "is_built_in_keyboard": true
-                        }
-                    ],
-                    "type": "device_if"
-                }
-            ],
-            "from": {
-                "key_code": "right_command",
-                "modifiers": {
-                    "optional": [
-                        "any"
-                    ]
-                }
-            },
-            "to": [
-                {
-                    "key_code": "r"
-                }
-            ],
-            "type": "basic"
-        },
-        {
-            "conditions": [
-                {
-                    "identifiers": [
-                        {
-                            "is_built_in_keyboard": true
-                        }
-                    ],
-                    "type": "device_if"
-                }
-            ],
-            "from": {
-                "key_code": "right_option",
-                "modifiers": {
-                    "optional": [
-                        "any"
-                    ]
-                }
-            },
-            "to": [
-                {
-                    "key_code": "right_command"
                 }
             ],
             "type": "basic"

@@ -2615,7 +2615,7 @@
             },
             "to": [
                 {
-                    "key_code": "r",
+                    "key_code": "hyphen",
                     "modifiers": [
                         "control",
                         "option",
@@ -3440,7 +3440,7 @@
             },
             "to": [
                 {
-                    "key_code": "hyphen",
+                    "key_code": "r",
                     "modifiers": [
                         "control",
                         "option",
@@ -5293,7 +5293,7 @@
             },
             "to": [
                 {
-                    "key_code": "r"
+                    "key_code": "hyphen"
                 }
             ],
             "type": "basic"
@@ -5683,7 +5683,7 @@
             },
             "to": [
                 {
-                    "key_code": "hyphen"
+                    "key_code": "r"
                 }
             ],
             "type": "basic"
